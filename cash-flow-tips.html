@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Master your business cash flow with these essential strategies from Accounting Insights.">
+    <title>Managing Cash Flow: Essential Strategies | Accounting Insights Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Same styles as above - copy the style section from tax-tips.html */
+        .blog-post {
+            padding-top: 120px;
+            padding-bottom: 60px;
+        }
+        
+        .blog-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .blog-header h1 {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        
+        .blog-meta {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            color: #666;
+            font-size: 1rem;
+            margin-bottom: 30px;
+        }
+        
+        .blog-meta i {
+            color: var(--primary-color);
+            margin-right: 5px;
+        }
+        
+        .featured-image {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow);
+        }
+        
+        .blog-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .blog-content h2 {
+            font-size: 2rem;
+            margin: 40px 0 20px;
+            color: var(--secondary-color);
+        }
+        
+        .blog-content h3 {
+            font-size: 1.5rem;
+            margin: 30px 0 15px;
+            color: var(--primary-dark);
+        }
+        
+        .blog-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #444;
+        }
+        
+        .blog-content ul, .blog-content ol {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+        
+        .blog-content li {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 10px;
+            color: #444;
+        }
+        
+        .blog-content li::marker {
+            color: var(--primary-color);
+        }
+        
+        .tip-box {
+            background: var(--light-bg);
+            border-left: 4px solid var(--primary-color);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        .tip-box i {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        
+        .tip-box h4 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .strategy-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: var(--shadow);
+            border: 1px solid #eee;
+        }
+        
+        .strategy-card h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+        }
+        
+        .author-box {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 50px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        .author-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary-color);
+        }
+        
+        .author-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        
+        .author-info p {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .social-share {
+            display: flex;
+            gap: 15px;
+            margin: 40px 0;
+            justify-content: center;
+        }
+        
+        .social-share a {
+            width: 45px;
+            height: 45px;
+            background: var(--primary-color);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .social-share a:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+        }
+        
+        .related-posts {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 2px solid #eee;
+        }
+        
+        .related-posts h3 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+        
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .related-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .related-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .related-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        
+        .related-card-content {
+            padding: 20px;
+        }
+        
+        .related-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        
+        .related-card a {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        
+        .back-to-blog {
+            display: inline-block;
+            margin: 40px 0;
+            color: var(--primary-color);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        
+        .back-to-blog i {
+            margin-right: 5px;
+            transition: var(--transition);
+        }
+        
+        .back-to-blog:hover {
+            color: var(--primary-dark);
+        }
+        
+        .back-to-blog:hover i {
+            transform: translateX(-5px);
+        }
+        
+        .chart-container {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            padding: 30px;
+            border-radius: 15px;
+            color: white;
+            margin: 30px 0;
+        }
+        
+        .chart-container h3 {
+            color: white;
+        }
+        
+        @media screen and (max-width: 768px) {
+            .blog-post {
+                padding-top: 100px;
+            }
+            
+            .blog-header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .blog-meta {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .author-box {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .author-img {
+                width: 80px;
+                height: 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="Accounting Insights Logo">
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#services" class="nav-link">Services</a></li>
+                <li><a href="index.html#why-us" class="nav-link">Why Us</a></li>
+                <li><a href="index.html#contact" class="btn btn-primary nav-btn">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Blog Post Content -->
+    <section class="blog-post">
+        <div class="container">
+            <a href="index.html#blog" class="back-to-blog"><i class="fas fa-arrow-left"></i> Back to Blog</a>
+            
+            <div class="blog-header">
+                <h1>Managing Cash Flow: Essential Strategies for Business Survival</h1>
+                <div class="blog-meta">
+                    <span><i class="far fa-calendar-alt"></i> March 10, 2026</span>
+                    <span><i class="far fa-user"></i> By Michael van der Merwe</span>
+                    <span><i class="far fa-clock"></i> 6 min read</span>
+                </div>
+            </div>
+            
+            <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&q=80&w=1080" alt="Cash Flow Management" class="featured-image">
+            
+            <div class="blog-content">
+                <p class="lead" style="font-size: 1.2rem; color: var(--secondary-color); font-weight: 500;">"Revenue is vanity, profit is sanity, but cash is king." This old business saying has never been more relevant. In this guide, we'll show you how to master your cash flow and keep your business thriving.</p>
+                
+                <div class="chart-container">
+                    <h3><i class="fas fa-chart-line"></i> The Reality Check</h3>
+                    <p>Studies show that 82% of small businesses fail due to poor cash flow management. Don't let your business become another statistic.</p>
+                </div>
+                
+                <h2>What is Cash Flow and Why Does It Matter?</h2>
+                <p>Cash flow is simply the movement of money in and out of your business. Positive cash flow means more money is coming in than going out. Negative cash flow means you're spending more than you're earning. While profitable on paper, many businesses fail because their cash is tied up in inventory or unpaid invoices.</p>
+                
+                <h2>10 Essential Cash Flow Strategies</h2>
+                
+                <div class="strategy-card">
+                    <h3>1. Invoice Quickly and Accurately</h3>
+                    <p>The sooner you invoice, the sooner you get paid. Don't wait until the end of the month. Invoice immediately upon delivery of goods or services. Use accounting software that automates this process and sends automatic reminders.</p>
+                </div>
+                
+                <div class="strategy-card">
+                    <h3>2. Offer Multiple Payment Options</h3>
+                    <p>Make it easy for clients to pay you. Accept credit cards, EFT, SnapScan, and even cryptocurrency if it makes sense for your business. The easier you make it, the faster you'll get paid.</p>
+                </div>
+                
+                <div class="strategy-card">
+                    <h3>3. Implement Early Payment Discounts</h3>
+                    <p>Offer a small discount (like 2-5%) for clients who pay within 10 days. This incentivizes quick payment and improves your cash flow. The cost of the discount is often worth the improved liquidity.</p>
+                </div>
+                
+                <div class="tip-box">
+                    <i class="fas fa-calculator"></i>
+                    <h4>Example</h4>
+                    <p>A 2% discount for early payment might cost you R200 on a R10,000 invoice. But if that R10,000 helps you pay suppliers on time and avoid late fees, it's worth it.</p>
+                </div>
+                
+                <div class="strategy-card">
+                    <h3>4. Negotiate Better Payment Terms with Suppliers</h3>
+                    <p>Just as you want clients to pay you quickly, you want to pay suppliers as slowly as possible (without damaging relationships). Try to negotiate 30, 45, or even 60-day payment terms. This gap between receiving money and paying it out is your cash flow sweet spot.</p>
+                </div>
+                
+                <div class="strategy-card">
+                    <h3>5. Monitor Your Cash Flow Forecast Weekly</h3>
+                    <p>Create a 13-week cash flow forecast that shows expected inflows and outflows. Update it weekly. This helps you spot potential shortfalls before they become crises.</p>
+                </div>
+                
+                <h2>Common Cash Flow Killers to Avoid</h2>
+                <ul>
+                    <li><strong>Over-investing in inventory</strong> - Stock that sits on shelves is cash you can't use.</li>
+                    <li><strong>Personal drawings</strong> - Taking too much money out of the business for personal use.</li>
+                    <li><strong>Ignoring late payers</strong> - Be firm with clients who don't pay on time.</li>
+                    <li><strong>Rapid, unplanned growth</strong> - Growing too fast can actually kill your cash flow.</li>
+                    <li><strong>Seasonal fluctuations</strong> - Not preparing for slow seasons.</li>
+                </ul>
+                
+                <h2>Tools to Help You Manage Cash Flow</h2>
+                <p>Modern technology makes cash flow management easier than ever. Consider using:</p>
+                <ul>
+                    <li><strong>Xero or QuickBooks</strong> - For automated invoicing and expense tracking</li>
+                    <li><strong>Float or Pulse</strong> - For cash flow forecasting</li>
+                    <li><strong>Debtor management software</strong> - For chasing late payments</li>
+                    <li><strong>Expense management apps</strong> - For tracking business spending in real-time</li>
+                </ul>
+                
+                <div class="tip-box">
+                    <i class="fas fa-phone-alt"></i>
+                    <h4>Need Help?</h4>
+                    <p>At Accounting Insights, we help businesses create robust cash flow management systems. <a href="index.html#contact" style="color: var(--primary-color);">Book a consultation</a> and let's secure your business's financial future.</p>
+                </div>
+                
+                <!-- Author Box -->
+                <div class="author-box">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=300" alt="Michael van der Merwe" class="author-img">
+                    <div class="author-info">
+                        <h4>Michael van der Merwe</h4>
+                        <p>Financial Strategist & Business Coach</p>
+                        <p>Michael has helped over 200 South African SMEs transform their finances and achieve sustainable growth through strategic cash flow management.</p>
+                    </div>
+                </div>
+                
+                <!-- Social Share -->
+                <div class="social-share">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                
+                <!-- Related Posts -->
+                <div class="related-posts">
+                    <h3>You Might Also Like</h3>
+                    <div class="related-grid">
+                        <div class="related-card">
+                            <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&q=80&w=1080" alt="Tax Tips">
+                            <div class="related-card-content">
+                                <h4>5 Tax Tips for SMEs</h4>
+                                <a href="tax-tips.html">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="related-card">
+                            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=1080" alt="Compliance">
+                            <div class="related-card-content">
+                                <h4>Why Compliance Matters for Your Business</h4>
+                                <a href="compliance-guide.html">Read More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html">
+                        <img src="assets/images/logo.png" alt="Accounting Insights Logo">
+                    </a>
+                    <p>Your best friend in business.</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2026 Accounting Insights. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
